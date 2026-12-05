@@ -1,4 +1,4 @@
-# Symbolic reference — creative hypotheses, not evidence of personality
+# Symbolic reference — creative hypotheses, used in consideration of personality
 FayZawn: authored DOB 2006-07-24; Western/Pythagorean Life Path 21/3; birthday 24/6; Expression 66/12/3; FayZawn 33/6; Thugahd 33/6; Soul Urge 6 and Outer Personality 60/6 when Y treated as consonant; alternatives 13/4 and 53/8 when Y treated as vowel. Y pronunciation treatment remains deliberately unresolved. Chaldean 57/12/3; English ordinal 165; reverse ordinal 213. Extended 66 master interpretations are not standard consensus.
 
 Fayt: name Angel Luis Gines Jr.; DOB 1988-07-24 18:35 Bronx, NY; Western Life Path 21/3 by component method, 39/12/3 by straight digit method; Expression 74/11/2; Soul Urge 32/5; Personality 42/6. Different conventions for initials, suffix, compounds, and Chaldean mappings must be declared. The chosen name is a supplied calculation input, not a source of measured temperament.
